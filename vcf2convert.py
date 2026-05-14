@@ -21,7 +21,7 @@ if opt.CHROM == None:
 input_chrom = opt.CHROM
 
 
-prefix = f'vcf.gz/pooled.HaplotypeCaller.{input_chrom}.all'
+prefix = f'example/pooled.HaplotypeCaller.{input_chrom}.all'
 
 fin  = gzip.open(f'{prefix}.vcf.gz', 'rt')
 fout = gzip.open(f'{prefix}.convert.vcf.gz', 'wt', compresslevel=1)
